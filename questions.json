@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": 1,
+    "question": "Which modal verb best completes the sentence?<br> I ______ swim very well.",
+    "options": ["must", "can", "should", "might"],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct modal verb to express permission:<br> ______ I go to the restroom?",
+    "options": ["Can", "Must", "Should", "Would"],
+    "correct": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Select the appropriate modal verb for advice:<br> You ______ eat more vegetables to stay healthy.",
+    "options": ["can", "should", "might", "must"],
+    "correct": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which modal verb indicates a strong obligation?<br> Students ______ submit their homework on time.",
+    "options": ["can", "might", "must", "would"],
+    "correct": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Identify the modal verb that shows possibility:<br> It ______ rain later today.",
+    "options": ["must", "can", "might", "should"],
+    "correct": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the verb in the sentence:<br> The sun shines brightly in the sky.",
+    "options": ["The", "shines", "brightly", "in"],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the highlighted verb in the sentence:<br> The birds <b>flew</b> gracefully across the sky.",
+    "options": ["Noun", "Helping verb", "Intransitive verb", "Transitive verb"],
+    "correct": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the transitive verb in the sentence:<br> She wrote a beautiful poem.",
+    "options": ["She", "wrote", "beautiful", "poem"],
+    "correct": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the intransitive verb in the sentence:<br> The leaves danced in the gentle breeze.",
+    "options": ["The", "leaves", "danced", "in"],
+    "correct": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the highlighted verb in the sentence:<br> The teacher <b>explained</b> the concept clearly.",
+    "options": ["Intransitive verb", "Modal verb", "Transitive verb", "None of the above"],
+    "correct": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Identify the modal verb in the sentence:<br> You should clean your room.",
+    "options": ["You", "Should", "Clean", "Room"],
+    "correct": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the correct pair of words with their verb type in the sentence:<br> The river flows through the valley.",
+    "options": ["The - Action verb", "river - Helping verb", "flows - Intransitive verb", "Through - Intransitive verb"],
+    "correct": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the highlighted verb:<br> Riya <b>opened</b> the window to let in some fresh air.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "correct": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the highlighted verb:<br> The teacher <b>explained</b> the lesson clearly to the class.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "correct": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the highlighted verb:<br> The children <b>laughed</b> loudly during the play.",
+    "options": ["Transitive verb", "Intransitive verb"],
+    "correct": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Which modal verb indicates a strong necessity?<br> You ______ wear a helmet when riding a bike.",
+    "options": ["can", "might", "must", "would"],
+    "correct": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct modal verb to express a polite offer:<br> ______ you like some help with your homework?",
+    "options": ["Can", "Must", "Would", "Should"],
+    "correct": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Select the modal verb that best fits the sentence:<br> We ______ go hiking tomorrow if the weather is good.",
+    "options": ["can", "must", "should", "might"],
+    "correct": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the modal verb that indicates a suggestion:<br> We ______ watch a movie tonight.",
+    "options": ["can", "should", "must", "might"],
+    "correct": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Select the modal verb that best expresses a possibility:<br> They ______ arrive late due to traffic.",
+    "options": ["must", "can", "might", "should"],
+    "correct": 2
+  }
+]
